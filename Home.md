@@ -1,1 +1,1 @@
-Welcome to the rockmore wiki!
+https://github.com/deliasound/notes/wiki
